@@ -11,12 +11,13 @@ iPhone companion app for Ray-Ban Meta Gen 2: capture photos and selected video f
 
 ## Development status
 
-Project foundation and technical plan are being established. Meta AI is installed and the glasses are identified as Ray-Ban Meta Gen 2. Developer Mode still needs to be verified on the user's device.
+Project foundation and technical plan are in place. Meta AI is installed and the glasses are identified as Ray-Ban Meta Gen 2. Developer Mode still needs to be verified on the user's device. A first FastAPI image-analysis backend has been added; the DAT-powered iOS camera client is the next major milestone.
 
 ## Documentation
 
 - [Architecture and MVP criteria](docs/architecture.md)
 - [Meta DAT setup and Developer Mode](docs/meta-dat-setup.md)
+- [Backend API setup](backend/README.md)
 
 ## Main dependency
 
